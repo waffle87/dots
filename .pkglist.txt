@@ -8,15 +8,16 @@ gnupg
 neovim
 node
 opencode
+openssl@3
 python@3.14
 rsync
+rustup
 sd
 starship
 typst
 unison
 uv
 vivid
-wireguard-tools
 yadm
 zoxide
 zsh-autosuggestions
