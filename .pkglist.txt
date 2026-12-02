@@ -27,7 +27,6 @@ git
 git-delta
 grim
 gtklock
-hydra
 imagemagick
 imv
 intel-ucode
@@ -47,7 +46,6 @@ mako
 man-db
 meld
 neovim
-nmap
 noto-fonts
 noto-fonts-cjk
 noto-fonts-emoji
@@ -58,7 +56,6 @@ opendoas
 openssh
 pacman-contrib
 pkgconf
-powertop
 procs
 ripgrep
 rsync
@@ -80,8 +77,6 @@ unzip
 uv
 vivid
 waybar
-wireguard-tools
-wireshark-qt
 wl-clipboard
 wl-mirror
 xdg-utils
