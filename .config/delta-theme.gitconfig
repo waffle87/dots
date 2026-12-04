@@ -1,0 +1,34 @@
+[delta "theme"]
+  dark = true
+  syntax-theme = ansi
+  file-modified-label = [*]
+  file-added-label = [+]
+  file-removed-label = [-]
+  file-copied-label = [==]
+  file-renamed-label = [->]
+  file-style = omit
+  hunk-header-decoration-style = "#7AA2F7" ul
+  hunk-header-file-style = "#7DCFFF" ul bold
+  hunk-header-line-number-style = "#E0AF68" box bold
+  hunk-header-style = file line-number syntax bold italic
+  plus-style = "#9ECE6A"
+  plus-emph-style = "#24283B" "#9ECE6A"
+  minus-style = "#F7768E"
+  minus-emph-style = "#24283B" "#F7768E"
+  line-numbers = true
+  line-numbers-minus-style = "#F7768E"
+  line-numbers-plus-style = "#9ECE6A"
+  line-numbers-left-style = "#7AA2F7"
+  line-numbers-right-style = "#7AA2F7"
+  line-numbers-zero-style = "#C0CAF5"
+  zero-style = syntax
+  whitespace-error-style = "#24283B" bold
+  blame-code-style = syntax
+  blame-format = "{author:<18} {commit:<6} {timestamp:<15}"
+  blame-palette = "#1A1B26" "#24283B" "#565F89"
+  merge-conflict-begin-symbol = ~
+  merge-conflict-end-symbol = ~
+  merge-conflict-ours-diff-header-style = "#E0AF68" bold
+  merge-conflict-ours-diff-header-decoration-style = "#7AA2F7" box
+  merge-conflict-theirs-diff-header-style = "#E0AF68" bold
+  merge-conflict-theirs-diff-header-decoration-style = "#7AA2F7" box
